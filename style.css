@@ -1,0 +1,63 @@
+body{
+    background-image: url("./bg.webp");
+    background-size: cover;
+    color: #fff;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+}
+.header{
+    justify-content: center;
+    display: flex;
+    gap: 200px;
+}
+.logo{
+    color: #fff;
+    text-decoration: none;
+    gap: 30px;
+}
+.menu a {
+    color: #fff;
+    text-decoration: none;
+}
+.menu{
+    display: flex;
+    gap: 50px;
+}
+.menu a:hover{
+    color: purple;
+}
+.main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    flex: 1;
+}
+.main img{
+    width: 400px;
+}
+.desc{
+    width: 300px;
+}
+.specs span{
+    font-weight: bold;
+    color: aliceblue;
+    font-size: 20px;
+}
+.specs div{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+@media screen and (max-width: 400px){
+    .main {
+        flex-direction: column-reverse;
+    }
+    .menu {
+        flex-direction: column;
+        gap: 5px;
+        align-items: flex-end;
+    }
+}
